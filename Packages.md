@@ -1,6 +1,5 @@
 ### [Catalog](#Catalog)
 Main package.
-
 #### Includes modules:
 - [CatalogController](#CatalogController)
 ---
@@ -9,14 +8,8 @@ Containes redux stores via [redux-store-controller](https://www.npmjs.com/packag
 
 [See more](https://github.com/mordenius/catalog-filtration/wiki/Stores)
 ---
-#### Includes modules:
-- [ProductListStore](#ProductListStores)
-- [AvailableFiltersStore](#AvailableFiltersStore)
-- [FilterMapStore](#FilterMapStore)
----
 ### [Listing](#Listing)
 Package for listing and preparing directory objects.
----
 #### Includes modules:
 - [ProductListing](#ProductListing)
 - [FilterListCollector](#FilterListCollector)
@@ -25,7 +18,6 @@ Package for listing and preparing directory objects.
 ---
 ### [Filter](#Filter)
 Filtration package.
-
 #### Includes modules:
 - [FilterController](#FilterController)
 - [FilterAccept](#FilterAccept)
