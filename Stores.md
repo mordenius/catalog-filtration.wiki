@@ -1,4 +1,3 @@
-# Stores
 Containes redux stores via [redux-store-controller](https://www.npmjs.com/package/redux-store-controller).
 
 ## Includes stores:
