@@ -13,7 +13,7 @@ Containes redux stores via [redux-store-controller](https://www.npmjs.com/packag
 - [ProductListStore](#ProductListStores)
 - [AvailableFiltersStore](#AvailableFiltersStore)
 - [FilterMapStore](#FilterMapStore)
-
+---
 ### [Listing](#Listing)
 Package for listing and preparing directory objects.
 ---
