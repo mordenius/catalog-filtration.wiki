@@ -1,0 +1,1 @@
+[Stores](https://github.com/mordenius/catalog-filtration/wiki/Stores)
