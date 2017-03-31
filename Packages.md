@@ -1,5 +1,3 @@
-# Packages
-## Description
 ### [Catalog](#Catalog)
 Main package.
 
